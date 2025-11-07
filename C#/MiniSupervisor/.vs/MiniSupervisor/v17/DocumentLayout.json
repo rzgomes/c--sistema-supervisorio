@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\raulg\\Downloads\\sistema_supervisorio\\sistema_supervisorio\\sistema_supervisorio\\C#\\MiniSupervisor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC08D4B2-0C79-497F-80CF-8262ED48B4EB}|MiniSupervisor\\MiniSupervisor.csproj|C:\\Users\\raulg\\Downloads\\sistema_supervisorio\\sistema_supervisorio\\sistema_supervisorio\\C#\\MiniSupervisor\\minisupervisor\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC08D4B2-0C79-497F-80CF-8262ED48B4EB}|MiniSupervisor\\MiniSupervisor.csproj|solutionrelative:minisupervisor\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC08D4B2-0C79-497F-80CF-8262ED48B4EB}|MiniSupervisor\\MiniSupervisor.csproj|c:\\users\\raulg\\downloads\\sistema_supervisorio\\sistema_supervisorio\\sistema_supervisorio\\c#\\minisupervisor\\minisupervisor\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC08D4B2-0C79-497F-80CF-8262ED48B4EB}|MiniSupervisor\\MiniSupervisor.csproj|solutionrelative:minisupervisor\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\raulg\\Downloads\\sistema_supervisorio\\sistema_supervisorio\\sistema_supervisorio\\C#\\MiniSupervisor\\MiniSupervisor\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "MiniSupervisor\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\raulg\\Downloads\\sistema_supervisorio\\sistema_supervisorio\\sistema_supervisorio\\C#\\MiniSupervisor\\MiniSupervisor\\Form1.Designer.cs",
+              "RelativeToolTip": "MiniSupervisor\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T01:45:07.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\raulg\\Downloads\\sistema_supervisorio\\sistema_supervisorio\\sistema_supervisorio\\C#\\MiniSupervisor\\MiniSupervisor\\Form1.cs",
+              "RelativeDocumentMoniker": "MiniSupervisor\\Form1.cs",
+              "ToolTip": "C:\\Users\\raulg\\Downloads\\sistema_supervisorio\\sistema_supervisorio\\sistema_supervisorio\\C#\\MiniSupervisor\\MiniSupervisor\\Form1.cs",
+              "RelativeToolTip": "MiniSupervisor\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T01:18:14.617Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

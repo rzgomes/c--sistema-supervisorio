@@ -1,0 +1,30 @@
+Montagem do Circuito
+
+-Sensor (LDR): Crie um divisor de tensão.
+Especificação: Qualquer LDR comum de 5mm ou 10mm.
+
+~Conecte uma perna do LDR ao pino 5V do Arduino.
+~Conecte a outra perna ao pino analógico A0.
+~Nesse mesmo pino (A0), conecte o resistor de 10kΩ. A outra ponta do resistor deve ser conectada ao GND.
+
+-Atuador (LED):
+Especificação: Qualquer LED difuso ou de alto brilho, de 3mm ou 5mm.
+
+~Conecte a perna maior do LED (anodo) ao resistor de 220Ω.
+~Conecte a outra ponta do resistor ao pino digital D7 do Arduino.
+~Conecte a perna menor do LED (catodo) ao GND.
+
+-Código do Arduino (.ino)
+
+~O código irá ler o valor do LDR a cada meio segundo, enviá-lo pela serial e ficará escutando por um comando ('1' ou '0') para ligar ou desligar o LED.
+
+-Resistor para o LDR (Divisor de Tensão)
+Especificação: 10 kΩ (kilo-ohms).
+
+Cores: Marrom, Preto, Laranja, Dourado.
+
+-Resistor para o LED (Limitador de Corrente)
+Especificação: Um valor entre 220 Ω (ohms) e 330 Ω.
+
+~Cores (220Ω): Vermelho, Vermelho, Marrom, Dourado.
+~Cores (330Ω): Laranja, Laranja, Marrom, Dourado.
